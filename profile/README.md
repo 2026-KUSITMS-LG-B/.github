@@ -1,5 +1,5 @@
-# LG전자 x KUSITMS <img width="135" alt="logo" src="https://github.com/user-attachments/assets/c9c648be-0636-462c-9f6c-3fe16df1baf9" align="left" />
-<h3><img valign="middle" src="https://img.shields.io/badge/BOLDMOVE-B2F2EE?style=for-the-badge" /> 통합 프로젝트 관리 자동화 서비스</h3>
+# LG전자 x KUSITMS <img width="130" alt="logo" src="https://github.com/user-attachments/assets/c9c648be-0636-462c-9f6c-3fe16df1baf9" align="left" />
+<h3><a href="https://boldmove.site"><img valign="middle" src="https://img.shields.io/badge/BOLDMOVE-B2F2EE?style=for-the-badge" /></a> 통합 프로젝트 관리 자동화 서비스</h3>
 
 <img width="1920" alt="README 1" src="https://github.com/user-attachments/assets/77a31166-a611-4cd7-9f49-ee4128c09364" />
 <img width="1920" alt="README 2" src="https://github.com/user-attachments/assets/4c27a379-6a37-41fb-a5f2-5945c2f7cda8" />
